@@ -1,0 +1,9 @@
+Data demo siap: NIM 2001, dosen PA PA001. CS102 memerlukan CS101; CS104 bentrok dengan CS101.
+Data demo siap: NIM 2001, dosen PA PA001. CS102 memerlukan CS101; CS104 bentrok dengan CS101.
+GET /docs: HTTP 200
+GET /openapi.json: HTTP 200
+GET /students: HTTP 200
+GET /courses: HTTP 200
+POST /krs/2001/add/CS101: HTTP 200, total_sks=3
+GET /krs/2001: HTTP 200, draft persisted
+PASS: seed idempotent; launcher, live HTTP, docs, database worker threads verified.

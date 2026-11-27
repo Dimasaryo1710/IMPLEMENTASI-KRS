@@ -1,0 +1,4 @@
+SEARCH p USING COVERING INDEX sqlite_autoindex_prerequisite_1 (kode_mk=?)
+CORRELATED SCALAR SUBQUERY 1
+SEARCH g USING COVERING INDEX idx_grades_pass (nim=? AND kode_mk=? AND semester<?)
+SEARCH m USING INDEX sqlite_autoindex_matakuliah_1 (code=?)
